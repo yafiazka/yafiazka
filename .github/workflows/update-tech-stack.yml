@@ -2,9 +2,8 @@ name: Update Tech Stack & Commits
 
 on:
   schedule:
-    # Berjalan otomatis setiap hari Minggu pukul 00:00 UTC (07:00 WIB)
     - cron: "0 0 * * 0"
-  workflow_dispatch: # Memungkinkan dijalankan manual lewat tab Actions
+  workflow_dispatch:
 
 permissions:
   contents: write
@@ -23,7 +22,6 @@ jobs:
 
       - name: Run README updater script
         env:
-          # Menggunakan token bawaan GitHub Actions (atau ganti ke secrets.GH_PAT jika ingin baca repo private)
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
         run: python .github/scripts/update_tech_stack.py
 
