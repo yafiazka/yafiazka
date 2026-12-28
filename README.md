@@ -11,7 +11,7 @@ Building scalable web applications with Laravel and cross-platform mobile apps w
 - Exploring **architecture best practices & API development**
 - Open to **open-source & freelance collaborations**
 - Reach me at **yafiazka19@gmail.com**
-- <!-- COMMITS:START --> Total commits this year: **updating...** <!-- COMMITS:END -->
+- <!-- COMMITS:START --> Total commits in 2026: **911** <!-- COMMITS:END -->
 
 ---
 
@@ -19,7 +19,7 @@ Building scalable web applications with Laravel and cross-platform mobile apps w
 
 <!-- TECH_STACK:START -->
 <p align="left">
-  <img src="https://skillicons.dev/icons?i=laravel,php,js,html,css,tailwind,bootstrap,mysql,flutter,kotlin,git,figma,vscode,postman&theme=light" alt="Tech Stack" />
+  <img src="https://skillicons.dev/icons?i=js,php,laravel,flutter,css,rust,ts,html,swift,cpp,sass,go,py,docker,bash,c,kotlin,git,figma,vscode,postman&theme=light" alt="Tech Stack" />
 </p>
 <!-- TECH_STACK:END -->
 
