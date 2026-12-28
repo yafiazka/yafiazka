@@ -11,7 +11,7 @@ Building scalable web applications with Laravel and cross-platform mobile apps w
 - Exploring **architecture best practices & API development**
 - Open to **open-source & freelance collaborations**
 - Reach me at **yafiazka19@gmail.com**
-- <!-- COMMITS:START -->Total commits this year: **updating...**<!-- COMMITS:END -->
+- <!-- COMMITS:START --> Total commits this year: **updating...** <!-- COMMITS:END -->
 
 ---
 
